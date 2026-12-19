@@ -4,8 +4,6 @@
 
 Hello, my name is Jonathan Castro, and I am the creator of the IssuesPHP framework. I am also a software engineer with over 10 years of experience working with PHP and frameworks such as Symfony, Laravel, CakePHP, Yii, CodeIgniter, and Slim. I am always open to working on or collaborating on interesting projects.
 
-<br />
-
 ## Contact :mailbox:
 
 _desarrolladorjonathan@hotmail.com_
