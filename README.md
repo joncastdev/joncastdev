@@ -1,6 +1,4 @@
-<p align="center"><a href="https://issuesphpframework.online/" target="_blank"><img src="https://issuesphpframework.online/public/images/issuesphp_framework_php.png" ></a></p>
-### Hi there, I'm Jonathan Castro  👋  
-
+<p align="center"><a href="https://issuesphpframework.online/" target="_blank"><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7F1ztOrSwBZbkkgZUUkJivRtTAHpw3ZB0Pt93yP0lED6i4uru4eaK4EkjSe3tZ1XjIP1Oq4HUvIpLash3tLGt82AQvTfD56delTu-zrJiPpKAB1nZgl_h1hyPd119a3XbOiCmcLqbTq82O-zFNsC8_UwOgFY2ojjj2Kk1-_C9HEUUgF2HjYXTx20QQ1wO/s1600/IssuesPHP%20Framework%20(1).png" ></a></p>
 
 ## About Me
 
